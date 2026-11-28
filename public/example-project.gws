@@ -1,0 +1,25 @@
+{
+  "format": "Guitar Workstation",
+  "formatVersion": 1,
+  "name": "Example Rock Progression",
+  "tempo": 120,
+  "timeSignature": [4, 4],
+  "keySignature": "C",
+  "bars": 16,
+  "tracks": [
+    {
+      "id": 1,
+      "name": "Lead Guitar",
+      "instrument": "Electric Guitar",
+      "tuning": "Standard E",
+      "muted": false,
+      "solo": false,
+      "volume": 0.8,
+      "notes": [
+        { "id": "example-1", "start": 0, "duration": 480, "pitch": 64, "string": 1, "fret": 0, "velocity": 96, "articulation": "normal" },
+        { "id": "example-2", "start": 480, "duration": 480, "pitch": 67, "string": 2, "fret": 0, "velocity": 96, "articulation": "normal" },
+        { "id": "example-3", "start": 960, "duration": 960, "pitch": 69, "string": 2, "fret": 2, "velocity": 100, "articulation": "normal" }
+      ]
+    }
+  ]
+}
